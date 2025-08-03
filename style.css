@@ -1,0 +1,13 @@
+body{
+    background-image:url("logo.jpeg");
+    
+}
+*{
+    color:brown;
+    text-align: justify;
+    border-style: dotted dashed solid double;
+    font-family: serif;
+}
+p{
+    color:lightblue;
+}
